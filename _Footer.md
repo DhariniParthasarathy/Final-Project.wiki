@@ -1,2 +1,2 @@
-ECE 397--Final Individual Project   
-BUZZER
+Miami University--ECE 387     
+Final Individual Project--BUZZER

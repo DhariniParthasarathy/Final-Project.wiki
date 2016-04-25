@@ -2,7 +2,7 @@
 -----
 Created by Dharini Parthasarathy
 
-Welcome to the Wiki of my Final Individual Project! In this Wiki, I hope to show you exactly how I created my project, and provide you all the information you would need to create your own!   
+Welcome to the Wiki of my Final Individual Project! In this Wiki, I hope to show you exactly how I created my project, and provide you all the information you would need to create your own.  
 
 For my final, I built up on my midterm project--Haptic Feedback. There, I worked with the DRV2605 Haptic Motor Driver. With a flex sensor providing the input, I controlled the different effects the motor driver would create on a vibration motor. I programmed a clicking effect when the sensor was bent in one direction, and a continuous buzz when it was bent in the other.
 

@@ -13,6 +13,7 @@ Here's what I came up with. Yes, it provides haptic output to the user, but what
 Confused yet? Don't worry. The next page, my project proposal, takes you through what my idea actually was. Then, you can go through the other pages to understand the logic behind the game, all the materials and components I used, how I wired it, and what code I used.
 
 Hope you enjoy!
+[NEXT: PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/Project-Proposal)
 
 Given below is the list of all the pages in this Wiki. 
 

@@ -1,8 +1,10 @@
 # ECE 387 Final Individual Project Proposal
 
-This project is built upon my Midterm project, wherein I used a haptic motor driver to create different effects on a vibration motor based on the input from a flex sensor.
+To reiterate, this project is built upon my midterm project, wherein I used a haptic motor driver to create different effects on a vibration motor based on the input from a flex sensor.
 
-For my Final Individual project, I hope to create a memory game, called ‘Buzzer,’ using haptic feedback. In this game, I will use the haptic motor driver to create different effects on the vibration motor. There are three effects I will create with the haptic motor driver: a click, a steady buzz, and a burst of buzzes. A sequence of outputs will be created, where each output can be any one of the three effects, and it will then sent to the vibration motor. The vibration motor will be held in the hand of the user, and they will be able to clearly feel the outputted effects. It is the user’s task to remember the sequence of outputs. 
+For my Final Individual project, I will be using the motor driver to create a memory game called 'BUZZER.'
+
+In this game, I will use the haptic motor driver to create different effects on the vibration motor. There are three effects I will create with the haptic motor driver: a click, a steady buzz, and a burst of buzzes. A sequence of outputs will be created, where each output can be any one of the three effects, and it will then sent to the vibration motor. The vibration motor will be held in the hand of the user, and they will be able to clearly feel the outputted effects. It is the user’s task to remember the sequence of outputs. 
 
 In order to win the game, the user will have to correctly input the sequence they felt from the vibration motor. Push buttons will be used for inputting—there will be one button for the click effect, one for the steady buzz and one for the burst. The user will have to press the buttons in the correct order in order to win.
 

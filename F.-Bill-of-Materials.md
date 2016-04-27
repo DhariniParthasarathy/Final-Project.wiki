@@ -12,3 +12,4 @@ Total | | $112.72
 Here, the Arduino Starter Kit included an Arduino Uno, a USB cable, a breadboard, wires, resistors, an LCD screen, LEDs, the buzzer, and so much more. As such, I am only including the cost of the kit, instead of the cost of each of the individual parts.
 
 [NEXT: WORKS CITED](https://github.com/DhariniParthasarathy/Final-Project/wiki/G.-Works-Cited)    
+[PREVIOUS: VIDEO](https://github.com/DhariniParthasarathy/Final-Project/wiki/E.-Video)

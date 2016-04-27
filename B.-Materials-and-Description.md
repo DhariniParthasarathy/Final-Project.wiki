@@ -55,3 +55,7 @@ IN/TRIG - This is a general purpose pin that can be used for a couple different 
 This tiny motor is perfect for near-silent, but most importantly, haptic indicators. With a 2-3.6V operating range, these units shake crazily at 3V. Once anchored to a PCB or within a pocket, the unit vibrates softly but noticeably. This high quality unit comes with a 3M adhesive backing and reinforced connection wires. This unit is perfect for our purposes with the gloves. The feedback is not too sudden, loud, or excessive. It vibrates softly, but noticeably, and can give appropriate feedback from our mouse.
 
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%2015%20Vibration%20Motor.png)
+
+## Push Button
+
+The push button is a component that connects two points in a circuit when you connect it. Depending on how the push button is connected, we can create conditions that perform a specific action. In this project, when the push button is unpressed, we read it as LOW, and when the push button is pressed, we read it as HIGH.

@@ -91,6 +91,9 @@ In this project, I use LEDs to show the user when they have to input the sequenc
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2011%20LED.png)
 
+[NEXT: ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)     
+[PREVIOUS: GAME SETUP](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Game-Setup)
+
 # References    
 *[Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     
 *[DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)     

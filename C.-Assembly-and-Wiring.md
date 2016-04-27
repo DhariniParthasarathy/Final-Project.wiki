@@ -16,6 +16,10 @@ To connect a push button to the Arduino, we need three wires.
 
 # LED Assembly
 
+* To build the circuit, connect one end of the resistor to a digital I/O pin.   
+* Then, connect the long leg of the LED (the positive leg, called the anode) to the other end of the resistor.   
+* Connect the short leg of the LED (the negative leg, called the cathode) to the Arduino GND, as shown in the diagram and the schematic below.
+
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2012%20LED%20Schematic.png)    
 
 # Buzzer Assembly

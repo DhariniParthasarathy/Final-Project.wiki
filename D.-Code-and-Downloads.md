@@ -18,3 +18,5 @@ Given below is link to data sheets for the DRV2605 Motor Driver:
 [DRV2605 Data Sheet](https://www.adafruit.com/datasheets/DRV2605.pdf)
 
 Please refer to these data sheets for further applications.
+
+[NEXT: VIDEO](https://github.com/DhariniParthasarathy/Final-Project/wiki/E.-Video)

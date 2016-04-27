@@ -19,4 +19,5 @@ Given below is link to data sheets for the DRV2605 Motor Driver:
 
 Please refer to these data sheets for further applications.
 
-[NEXT: VIDEO](https://github.com/DhariniParthasarathy/Final-Project/wiki/E.-Video)
+[NEXT: VIDEO](https://github.com/DhariniParthasarathy/Final-Project/wiki/E.-Video)    
+[PREVIOUS: ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)

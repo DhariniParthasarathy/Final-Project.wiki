@@ -95,9 +95,9 @@ In this project, I use LEDs to show the user when they have to input the sequenc
 [PREVIOUS: PROJECT PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal)
 
 # References    
-*[Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     
-*[DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)     
-*[Vibration Motor](https://www.sparkfun.com/products/8449)     
-*[Arduino Push Button](https://www.arduino.cc/en/tutorial/pushbutton)       
-*[Arduino LCD](https://www.arduino.cc/en/Tutorial/HelloWorld)      
-*[Arduino LED](https://www.arduino.cc/en/tutorial/blink)
+* [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     
+* [DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)     
+* [Vibration Motor](https://www.sparkfun.com/products/8449)     
+* [Arduino Push Button](https://www.arduino.cc/en/tutorial/pushbutton)       
+* [Arduino LCD](https://www.arduino.cc/en/Tutorial/HelloWorld)      
+* [Arduino LED](https://www.arduino.cc/en/tutorial/blink)

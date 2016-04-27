@@ -16,7 +16,7 @@ If, at any point, the user inputs the sequence incorrectly, the game will end wi
 
 Here is what happens when a user plays the game. 
 
-An LCD is used to provide instructions to the user. This tells them that the outputs have started, or asking them to input the sequence they remember, and information on which level they are in.
+An LCD is used to provide instructions to the user. This tells them that the outputs have started, or asks them to input the sequence they remember, and gives them information on which level they are in.
 
 The vibration motor will be held in the hand of the user. This is how the user will feel the outputted effects.
 

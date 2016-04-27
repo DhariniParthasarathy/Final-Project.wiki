@@ -4,7 +4,9 @@ To assemble the motor driver, please follow the instruction given [here](https:/
 
 # LCD Screen Assembly  
 
-For the LCD Assembly, please look at the Fritzing image and schematic given below. The exact connections for this project will be given under 'Wiring' later on in this page.
+For the LCD Assembly, please look at the Fritzing image and schematic given below. The exact connections for this project will be given under 'Wiring' later on in this page. 
+
+For more details, please visit [here](https://www.arduino.cc/en/Tutorial/HelloWorld). The tutorial takes you through how to properly wire and LCD and program it.
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%208%20LCD%20Fritzing.png)
     

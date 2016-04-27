@@ -1,5 +1,9 @@
 # Code
 
+The basis for the code used in this project comes from my midterm project. Please refer to that for more information.
+
+<a href="https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/CODE-AND-DOWNLOADS target="_blank">MIDTERM CODE</a>
+
 Here is the code for this project:
 
     #include <Wire.h>

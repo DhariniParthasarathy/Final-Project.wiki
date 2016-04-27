@@ -14,7 +14,7 @@ Confused yet? Don't worry. The next page, my project proposal, takes you through
 
 Hope you enjoy!    
 
-[NEXT: PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/Project-Proposal)
+[NEXT: PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal)
 
 Given below is the list of all the pages in this Wiki. 
 

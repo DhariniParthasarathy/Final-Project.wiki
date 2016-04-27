@@ -2,7 +2,8 @@
 
 The Code Base for this project is given below. The main base for this project comes from my midterm project (the link to this is given separately). This code base also contains example programs for how to create different effects using the motor driver, how to display "Hello World!" on the LCD, how to blink an LED, and how to create a tone on the buzzer. These programs were used as background information for this project, and were used to develop the correct syntax for the project code.
 
-<a href="<a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Code-Base" target="_blank">CODE BASE</a>" target="_blank">MIDTERM CODE</a>    
+<a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Code-Base" target="_blank">MIDTERM CODE</a>
+ 
 <a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Code-Base" target="_blank">CODE BASE</a>
 
 Here is the code for this project:

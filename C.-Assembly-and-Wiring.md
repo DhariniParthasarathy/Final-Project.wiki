@@ -24,6 +24,11 @@ To connect a push button to the Arduino, we need three wires.
 
 # Buzzer Assembly
 
+* To connect the buzzer to the Arduino, connect one end of the buzzer to gnd.   
+* Connect the other end to a digital I/O pin. A Fritzing image is shown below.
+
+![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2013%20Buzzer%20Fritzing.png)
+
 # Entire Circuit
 
 [NEXT: CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Final-Project/wiki/D.-Code-and-Downloads)    

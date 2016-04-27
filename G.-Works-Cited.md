@@ -12,4 +12,5 @@
 
 [6]"About GitHub Wikis - User Documentation", Help.github.com, 2016. [Online]. Available: https://help.github.com/articles/about-github-wikis/. [Accessed: 05- Mar- 2016].
 
-[PREVIOUS: BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)
+[PREVIOUS: BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)    
+[BACK TO HOME](https://github.com/DhariniParthasarathy/Final-Project/wiki)

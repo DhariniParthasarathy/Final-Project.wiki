@@ -19,8 +19,7 @@ Hope you enjoy!
 Given below is the list of all the pages in this Wiki. 
 
 Pages:  
-[PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/Project-Proposal)    
-[GAME SETUP](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Game-Setup)    
+[PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal)    
 [MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)   
 [ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)   
 [CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Final-Project/wiki/D.-Code-and-Downloads)     

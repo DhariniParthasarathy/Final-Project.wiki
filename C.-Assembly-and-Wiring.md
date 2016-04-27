@@ -97,5 +97,9 @@ Connect the buzzer to ground as per the assembly instructions.
 
 # Entire Circuit
 
+Here is a fritzing image of the entire circuit!
+
+![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2014%20Fritizing%20of%20project.png)
+
 [NEXT: CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Final-Project/wiki/D.-Code-and-Downloads)    
 [PREVIOUS: MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)

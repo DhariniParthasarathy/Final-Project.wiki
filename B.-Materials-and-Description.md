@@ -65,15 +65,15 @@ In this project, I use the Liquid Crystal Display to give instructions to the us
 
 The LCDs have a parallel interface, meaning that the microcontroller has to manipulate several interface pins at once to control the display. The interface consists of the following pins:
 
-A register select (RS) pin that controls where in the LCD's memory you're writing data to. You can select either the data register, which holds what goes on the screen, or an instruction register, which is where the LCD's controller looks for instructions on what to do next.
+A **register select (RS)** pin that controls where in the LCD's memory you're writing data to. You can select either the data register, which holds what goes on the screen, or an instruction register, which is where the LCD's controller looks for instructions on what to do next.
 
-A Read/Write (R/W) pin that selects reading mode or writing mode
+A **Read/Write (R/W)** pin that selects reading mode or writing mode
 
-An Enable pin that enables writing to the registers
+An **Enable pin** that enables writing to the registers
 
-8 data pins (D0 -D7). The states of these pins (high or low) are the bits that you're writing to a register when you write, or the values you're reading when you read.
+**8 data pins (D0 -D7)**. The states of these pins (high or low) are the bits that you're writing to a register when you write, or the values you're reading when you read.
 
-There's also a display contrast pin (Vo), power supply pins (+5V and Gnd) and LED Backlight (Bklt+ and BKlt-) pins that you can use to power the LCD, control the display contrast, and turn on and off the LED backlight, respectively.
+There's also a **display contrast pin (Vo)**, **power supply pins (+5V and Gnd)** and **LED Backlight (Bklt+ and BKlt-)** pins that you can use to power the LCD, control the display contrast, and turn on and off the LED backlight, respectively.
 
 The process of controlling the display involves putting the data that form the image of what you want to display into the data registers, then putting instructions in the instruction register. The LiquidCrystal Library simplifies this for you so you don't need to know the low-level instructions.
 
@@ -81,15 +81,13 @@ The process of controlling the display involves putting the data that form the i
 
 The push button is a component that connects two points in a circuit when you connect it. 
 
-Here, we connect three wires from the push button to the Arduino. First, we connect one leg of the push button through a pull-up resistor to ground. The second goes from the corresponding leg to 5V. The third connect the push button to a digital I/O pin. Depending on how the push button is connected, we can create conditions that perform a specific action. In this project, when the push button is unpressed, we read it as LOW, and when the push button is pressed, we read it as HIGH.
+Depending on how the push button is connected, we can create conditions that perform a specific action. In this project, when the push button is unpressed, we read it as LOW, and when the push button is pressed, we read it as HIGH.
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2010%20Push%20Button.png)
 
 ## LED
 
 In this project, I use LEDs to show the user when they have to input the sequence (using a green LED) and when they have lost the game (using a red LED).
-
-To connect the LED to the Arduino, we connect the long end to a pull-down resistor whose other end is connect to a digital I/O pin. The other end of the LED is connected to gnd. 
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2011%20LED.png)
 

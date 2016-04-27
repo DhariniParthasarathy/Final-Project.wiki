@@ -85,11 +85,18 @@ Here, we connect three wires from the push button to the Arduino. First, we conn
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2010%20Push%20Button.png)
 
+## LED
+
+In this project, I use LEDs to show the user when they have to input the sequence (using a green LED) and when they have lost the game (using a red LED).
+
+To connect the LED to the Arduino, we connect the long end to a pull-down resistor whose other end is connect to a digital I/O pin. The other end of the LED is connected to gnd. 
+
+![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2011%20LED.png)
 
 # References    
-[Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     
-[DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)     
-[Vibration Motor](https://www.sparkfun.com/products/8449)     
-[Arduino Push Button](https://www.arduino.cc/en/tutorial/pushbutton)       
-[Arduino LCD](https://www.arduino.cc/en/Tutorial/HelloWorld)      
-[Arduino LED](https://www.arduino.cc/en/tutorial/blink)
+*[Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     
+*[DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)     
+*[Vibration Motor](https://www.sparkfun.com/products/8449)     
+*[Arduino Push Button](https://www.arduino.cc/en/tutorial/pushbutton)       
+*[Arduino LCD](https://www.arduino.cc/en/Tutorial/HelloWorld)      
+*[Arduino LED](https://www.arduino.cc/en/tutorial/blink)

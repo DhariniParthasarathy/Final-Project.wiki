@@ -11,3 +11,5 @@
 [5]"Arduino - ArduinoBoardUno", Arduino.cc, 2016. [Online]. Available: https://www.arduino.cc/en/Main/ArduinoBoardUno. [accessed: 05- Mar- 2016].   
 
 [6]"About GitHub Wikis - User Documentation", Help.github.com, 2016. [Online]. Available: https://help.github.com/articles/about-github-wikis/. [Accessed: 05- Mar- 2016].
+
+[PREVIOUS: BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)

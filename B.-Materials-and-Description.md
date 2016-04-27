@@ -1,6 +1,6 @@
-Here is a list of all the components I used for this project:
-
 # Materials
+
+Here is a list of all the components I used for this project:
 
 1. Arduino Uno    
 2. DRV2605 Haptic Motor Driver    
@@ -13,7 +13,7 @@ Here is a list of all the components I used for this project:
 9. Breadboard    
 10. Wires    
 
-And, here is a description of the materials:
-
 # Description
+
+And, here is a description of the materials:
 

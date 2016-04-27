@@ -12,5 +12,19 @@ There will be 7 levels in the game. In the first level, the output will be a seq
 
 If, at any point, the user inputs the sequence incorrectly, the game will end with a red LED lighting up and a buzzer sounding for 2 seconds.
 
+# Game Setup
+
+Here is what happens when a user plays the game. 
+
+The LCD is used to provide instructions to the user. This tells them that the outputs have started, or asking them to input the sequence they remember, and information on which level they are in.
+
+The vibration motor will be held in the hand of the user. This is how the user will feel the outputted effects.
+
+There are three push buttons, corresponding to each effect. The user will have to press the push buttons in the correct order to pass that set in the game.
+
+There are two LEDs. A green LED that tells the user it is time to remember the sequence and input it, and a red LED that lights up when the user has lost the game.
+
+Finally, there is a buzzer that sounds if the user loses the game.
+
 [NEXT: MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)    
 [PREVIOUS: HOME](https://github.com/DhariniParthasarathy/Final-Project/wiki)

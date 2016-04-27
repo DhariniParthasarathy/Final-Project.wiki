@@ -20,13 +20,13 @@ For more details, please visit [here](https://www.arduino.cc/en/Tutorial/HelloWo
 
 To connect a push button to the Arduino, we need three wires. 
 
-* The first goes from one leg of the pushbutton through a pull-up resistor to the gnd.    
+* The first goes from one leg of the pushbutton through a pull-up 10k ohm resistor to the gnd.    
 * The second goes from the corresponding leg of the pushbutton to the 5V supply.    
 * The third connects to a digital I/O pin which reads the button's state.
 
 # LED Assembly
 
-* To build the circuit, connect one end of the resistor to a digital I/O pin.   
+* To build the circuit for an LED, connect one end of a 220 ohm resistor to a digital I/O pin.   
 * Then, connect the long leg of the LED (the positive leg, called the anode) to the other end of the resistor.   
 * Connect the short leg of the LED (the negative leg, called the cathode) to the Arduino GND, as shown in the diagram and the schematic below.
 
@@ -58,16 +58,42 @@ To connect a push button to the Arduino, we need three wires.
 ### LCD Wiring
 
 * LCD RS pin to digital pin 2   
+
 * LCD Enable pin to digital pin 3   
+
 * LCD D4 pin to digital pin 4   
+
 * LCD D5 pin to digital pin 5   
+
 * LCD D6 pin to digital pin 6   
+
 * LCD D7 pin to digital pin 7   
+
 * Additionally, wire a 10k pot to +5V and GND, with it's wiper (output) to LCD screens VO pin (pin3). A 220 ohm resistor is used to power the backlight of the display, usually on pin 15 and 16 of the LCD connector
 
 ### Push Button Wiring
+
+In this project, we are using three push buttons. Let us call them the 'ramp button,' the 'buzz button,' and the 'burst button.' Connect the push button to ground the 5V as per the assembly instruction given above. 
+
+* The digital I/O pin of the ramp button is 8.
+
+* The digital I/O pin of the ramp button is 9.
+
+* The digital I/O pin of the ramp button is 10.
+
 ### LED Wiring
+
+In this project, we use two LEDs. Let us call then 'red LED,' and 'green LED.' Connect the LED to ground and a resistor as per the assembly instructions.
+
+* The digital I/O pin of the green LED is 13.
+
+* The digital I/O pin of the red LED is 12.
+
 ### Buzzer Wiring
+
+Connect the buzzer to ground as per the assembly instructions. 
+
+* The digital I/O pin of the buzzer is 11.
 
 # Entire Circuit
 

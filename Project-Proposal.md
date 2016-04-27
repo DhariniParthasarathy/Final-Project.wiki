@@ -4,7 +4,7 @@ To reiterate, this project is built upon my midterm project, wherein I used a ha
 
 For my Final Individual project, I will be using the motor driver to create a memory game called 'BUZZER.'
 
-In my midterm, I demonstrated that I could program the motor driver to create different effects on the vibration motor. I utilized that knowledge to create three different effects--a click, a steady buzz, ad a burst of buzzes--that I could output through the vibration motor.
+In my midterm, I demonstrated that I could program the motor driver to create different effects on the vibration motor. I utilized that knowledge to create three different effects--a click, a steady buzz, and a burst of buzzes--that I could output through the vibration motor.
 
 Here, I randomly create a sequence of outputs, where each output can be on of the three effects. This game asks you to remember the order in which the effects are outputted and then enter that order correctly. To do this, the user will hold the vibration motor in one hand, and input their order using push buttons.
 

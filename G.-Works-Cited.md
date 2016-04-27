@@ -12,5 +12,11 @@
 
 [6]"About GitHub Wikis - User Documentation", Help.github.com, 2016. [Online]. Available: https://help.github.com/articles/about-github-wikis/. [Accessed: 05- Mar- 2016].
 
+[7]"Arduino - Pushbutton", Arduino.cc, 2016. [Online]. Available: https://www.arduino.cc/en/tutorial/pushbutton. [Accessed: 20- Apr- 2016].
+
+[8]"Arduino - Blink", Arduino.cc, 2016. [Online]. Available: https://www.arduino.cc/en/tutorial/blink. [Accessed: 20- Apr- 2016].
+
+[9]"Arduino - HelloWorld", Arduino.cc, 2016. [Online]. Available: https://www.arduino.cc/en/Tutorial/HelloWorld. [Accessed: 20- Apr- 2016].
+
 [PREVIOUS: BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)    
 [BACK TO HOME](https://github.com/DhariniParthasarathy/Final-Project/wiki)

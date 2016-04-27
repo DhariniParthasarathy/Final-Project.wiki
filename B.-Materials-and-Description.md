@@ -91,6 +91,10 @@ In this project, I use LEDs to show the user when they have to input the sequenc
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2011%20LED.png)
 
+## Buzzer
+
+In this project, I used the buzzer to emit a sound when the user lost the game. This sounds plays for 2 seconds before the game ends.
+
 [NEXT: ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)     
 [PREVIOUS: PROJECT PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal)
 

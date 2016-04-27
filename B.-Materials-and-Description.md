@@ -84,3 +84,12 @@ The push button is a component that connects two points in a circuit when you co
 Here, we connect three wires from the push button to the Arduino. First, we connect one leg of the push button through a pull-up resistor to ground. The second goes from the corresponding leg to 5V. The third connect the push button to a digital I/O pin. Depending on how the push button is connected, we can create conditions that perform a specific action. In this project, when the push button is unpressed, we read it as LOW, and when the push button is pressed, we read it as HIGH.
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2010%20Push%20Button.png)
+
+
+# References    
+[Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     
+[DRV2605 Breakout Motor Driver](https://learn.adafruit.com/adafruit-drv2605-haptic-controller-breakout/overview)     
+[Vibration Motor](https://www.sparkfun.com/products/8449)     
+[Arduino Push Button](https://www.arduino.cc/en/tutorial/pushbutton)       
+[Arduino LCD](https://www.arduino.cc/en/Tutorial/HelloWorld)      
+[Arduino LED](https://www.arduino.cc/en/tutorial/blink)

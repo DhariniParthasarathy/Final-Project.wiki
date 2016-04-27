@@ -92,7 +92,7 @@ In this project, I use LEDs to show the user when they have to input the sequenc
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2011%20LED.png)
 
 [NEXT: ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)     
-[PREVIOUS: GAME SETUP](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Game-Setup)
+[PREVIOUS: PROJECT PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal)
 
 # References    
 *[Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     

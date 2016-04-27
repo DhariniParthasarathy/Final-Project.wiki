@@ -1,6 +1,10 @@
 # DRV2605 Assembly
 
-# LCD Screen Assembly
+To assemble the motor driver, please follow the instruction given [here](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING). 
+
+# LCD Screen Assembly  
+
+For the LCD Assembly, please look at the Fritzing image and schematic given below. The exact connections for this project will be given under 'Wiring' later on in this page.
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%208%20LCD%20Fritzing.png)
     

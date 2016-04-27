@@ -8,6 +8,6 @@ In my midterm, I demonstrated that I could program the motor driver to create di
 
 Here, I randomly create a sequence of outputs, where each output can be on of the three effects. This game asks you to remember the order in which the effects are outputted and then enter that order correctly. To do this, the user will hold the vibration motor in one hand, and input their order using push buttons.
 
-There will be 7 levels in the game. In the first level, the output will be a sequence of 4. The output for the second level will be a sequence of 5, and so on until the tenth level where the output will be a sequence of 10. In order to pass a level, the user must correctly input the outputted sequence five times in a row. The game is won when the user can get through all 7 levels without making a mistake. 
+There will be 7 levels in the game. In the first level, the output will be a sequence of 4. The output for the second level will be a sequence of 5, and so on until the tenth level where the output will be a sequence of 10. In order to pass a level, the user must correctly input the outputted sequence five times in a row. **The game is won when the user can get through all 7 levels without making a mistake.** 
 
 If, at any point, the user inputs the sequence incorrectly, the game will end with a red LED lighting up and a buzzer sounding for 2 seconds.

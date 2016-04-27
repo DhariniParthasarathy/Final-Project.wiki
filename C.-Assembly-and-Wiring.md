@@ -3,6 +3,7 @@
 To assemble the motor driver, please follow the instruction given [here](https://github.com/DhariniParthasarathy/Haptic-Feedback/wiki/ASSEMBLY-AND-WIRING). 
 
 The final product will look like this:
+
 ![](https://raw.githubusercontent.com/DhariniParthasarathy/Haptic-Feedback/master/Picture%208%20Soldering%20the%20motor.png)
 
 # LCD Screen Assembly  

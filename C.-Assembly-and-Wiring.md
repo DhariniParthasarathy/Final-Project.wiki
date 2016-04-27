@@ -8,6 +8,12 @@
 
 # Push Button Assembly
 
+To connect a push button to the Arduino, we need three wires. 
+
+*The first goes from one leg of the pushbutton through a pull-up resistor to the gnd.    
+*The second goes from the corresponding leg of the pushbutton to the 5V supply.    
+*The third connects to a digital I/O pin which reads the button's state.
+
 # LED Assembly
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2012%20LED%20Schematic.png)    

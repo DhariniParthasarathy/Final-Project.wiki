@@ -5,7 +5,7 @@ Here is a list of all the components I used for this project:
 1. Arduino Uno    
 2. DRV2605 Haptic Motor Driver    
 3. Vibration Motor    
-4. LCD Shield    
+4. LCD Screen    
 5. Push Buttons    
 6. LED    
 7. Buzzer  

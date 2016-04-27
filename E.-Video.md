@@ -1,1 +1,2 @@
-[NEXT: BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)
+[NEXT: BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)    
+[PREVIOUS: CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Final-Project/wiki/D.-Code-and-Downloads)

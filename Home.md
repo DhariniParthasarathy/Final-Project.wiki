@@ -25,6 +25,6 @@ Pages:
 [MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)   
 [ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)   
 [CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Final-Project/wiki/D.-Code-and-Downloads)     
-[VIDEO](https://github.com/DhariniParthasarathy/Final-Project/wiki/E.-Video)       
+[VIDEO](https://github.com/DhariniParthasarathy/Final-Project/wiki/E.-Video)  _This links to the Video Demo_       
 [BILL OF MATERIALS](https://github.com/DhariniParthasarathy/Final-Project/wiki/F.-Bill-of-Materials)      
 [WORKS CITED](https://github.com/DhariniParthasarathy/Final-Project/wiki/G.-Works-Cited)

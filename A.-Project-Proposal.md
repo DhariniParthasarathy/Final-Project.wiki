@@ -2,6 +2,8 @@
 
 To reiterate, this project is built upon my midterm project, wherein I used a haptic motor driver to create different effects on a vibration motor based on the input from a flex sensor.
 
+![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2016%20Project%20Image.png)    
+
 For my Final Individual project, I will be using the motor driver to create a memory game called 'BUZZER.'
 
 In my midterm, I demonstrated that I could program the motor driver to create different effects on the vibration motor. I utilized that knowledge to create three different effects--a click, a steady buzz, and a burst of buzzes--that I could output through the vibration motor.

@@ -1,7 +1,7 @@
 #Table of Contents
 
 Given below is the table of contents for this page:
-1. [DRV2605 Assembly](#DRV2605-Assembly)
+1. [DRV2605 Assembly](#DRV2605-Assembly)     
 2. [LCD Screen Assembly](#LCD-Screen-Assembly)    
 3. [Push Button Assembly](#Push-Button-Assembly)    
 4. [LED Assembly](#LED-Assembly)    

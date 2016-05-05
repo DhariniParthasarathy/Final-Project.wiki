@@ -1,3 +1,10 @@
+#Table of Contents
+
+Here is the list of topics covered in this page:    
+1. [Project Proposal](#Project-Proposal)    
+2. [Game Setup](#Game-Setup)   
+3. [Added Value](#Added-Value)
+
 # ECE 387 Final Individual Project Proposal
 
 To reiterate, this project is built upon my midterm project, wherein I used a haptic motor driver to create different effects on a vibration motor based on the input from a flex sensor.
@@ -27,6 +34,8 @@ There are three push buttons, corresponding to each effect. The user will have t
 There are two LEDs. A green LED that tells the user it is time to remember the sequence and input it, and a red LED that lights up when the user has lost the game.
 
 Finally, there is a buzzer that sounds if the user loses the game.
+
+#Added Value
 
 [NEXT: MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)    
 [PREVIOUS: HOME](https://github.com/DhariniParthasarathy/Final-Project/wiki)

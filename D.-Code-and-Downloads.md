@@ -357,7 +357,7 @@ Here is the code for this project:
 
 Here is a link to the code as well:
 
-<a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Project-Code" target="_blank">PROJECT CODE</a>
+<a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Added-Value-Code" target="_blank">PROJECT CODE</a>
 
 # Downloads
 

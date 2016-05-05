@@ -37,5 +37,7 @@ Finally, there is a buzzer that sounds if the user loses the game.
 
 #<a name="Added-Value"></a>Added Value
 
+For the final project, the value I added was in creating and programming the game. I connected all the different electronic components together and then programmed the microcontroller to effectively use them. While I did reference a lot of code samples to learn how to connect and use the different components, I wrote the final code for this project from scratch.
+
 [NEXT: MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)    
 [PREVIOUS: HOME](https://github.com/DhariniParthasarathy/Final-Project/wiki)

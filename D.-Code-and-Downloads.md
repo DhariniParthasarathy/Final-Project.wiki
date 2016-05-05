@@ -4,7 +4,7 @@ The Code Base for this project is given below. The main base for this project co
 
 <a href="https://github.com/DhariniParthasarathy/Final-Project/blob/master/Code-Base/Midterm%20Code.ino" target="_blank">MIDTERM CODE</a>
  
-<a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Code-Base" target="_blank">CODE BASE</a>
+<a href="https://github.com/DhariniParthasarathy/Final-Project/tree/master/Reference-Code" target="_blank">CODE BASE</a>
 
 Here is the code for this project:
 

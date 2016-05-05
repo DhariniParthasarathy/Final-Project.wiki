@@ -16,12 +16,12 @@ Confused yet? Don't worry. The next page, my project proposal, takes you through
 
 Hope you enjoy!    
 
-[NEXT: PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal-and-Added-Value)
+[NEXT: PROPOSAL and ADDED VALUE](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal-and-Added-Value)
 
 Given below is the list of all the pages in this Wiki. 
 
 Pages:  
-[PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal-and-Added-Value)    
+[PROPOSAL and ADDED VALUE](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal-and-Added-Value)    
 [MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)   
 [ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)   
 [CODE AND DOWNLOADS](https://github.com/DhariniParthasarathy/Final-Project/wiki/D.-Code-and-Downloads)     

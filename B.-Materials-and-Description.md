@@ -91,7 +91,7 @@ In this project, I use LEDs to show the user when they have to input the sequenc
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2011%20LED.png)
 
-## Buzzer
+## <a name="Buzzer"></a>Buzzer
 
 In this project, I used the buzzer to emit a sound when the user lost the game. This sounds plays for 2 seconds before the game ends.
 

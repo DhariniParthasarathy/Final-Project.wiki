@@ -96,7 +96,7 @@ In this project, I use LEDs to show the user when they have to input the sequenc
 In this project, I used the buzzer to emit a sound when the user lost the game. This sounds plays for 2 seconds before the game ends.
 
 [NEXT: ASSEMBLY AND WIRING](https://github.com/DhariniParthasarathy/Final-Project/wiki/C.-Assembly-and-Wiring)     
-[PREVIOUS: PROJECT PROPOSAL](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal)
+[PREVIOUS: PROJECT PROPOSAL and ADDED VALUE](https://github.com/DhariniParthasarathy/Final-Project/wiki/A.-Project-Proposal-and-Added-Value)
 
 # References    
 * [Arduino Uno](https://www.arduino.cc/en/Main/ArduinoBoardUno)     

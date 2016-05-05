@@ -4,11 +4,11 @@ Here is a list of all the components I used for this project:
 
 1. [Arduino Uno](#Arduino-Uno)    
 2. [DRV2605 Haptic Motor Driver](#DRV2605-Haptic-Motor-Driver)    
-3. Vibration Motor    
-4. LCD Screen    
-5. Push Buttons    
-6. LEDs    
-7. Buzzer  
+3. [Vibration Motor](#Vibration-Motor)    
+4. [LCD Screen](#LCD-Screen)    
+5. [Push Buttons](#Push-Button)    
+6. [LEDs](#LEDs)    
+7. [Buzzer](#Buzzer)  
 8. Resistors  
 9. Breadboard    
 10. Wires    
@@ -50,14 +50,14 @@ SDA - I2C data pin, connect to your microcontrollers I2C data line. This pin can
  
 IN/TRIG - This is a general purpose pin that can be used for a couple different uses. One use is to read analog audio in to control the audio-to-haptic code. Another use is to 'trigger' the effects to go rather than sending a I2C command.
 
-## Vibration Motor
+## <a name="Vibration-Motor"></a>Vibration Motor
 
 This tiny motor is perfect for near-silent, but most importantly, haptic indicators. With a 2-3.6V operating range, these units shake crazily at 3V. Once anchored to a PCB or within a pocket, the unit vibrates softly but noticeably. This high quality unit comes with a 3M adhesive backing and reinforced connection wires. This unit is perfect for our purposes with the gloves. The feedback is not too sudden, loud, or excessive. It vibrates softly, but noticeably, and can give appropriate feedback from our mouse.
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%204%20Vibration%20Motor.png)
 
 
-## LCD Screen
+## <a name="LCD-Screen"></a>LCD Screen
 
 In this project, I use the Liquid Crystal Display to give instructions to the user. 
 
@@ -77,7 +77,7 @@ There's also a **display contrast pin (Vo)**, **power supply pins (+5V and Gnd)*
 
 The process of controlling the display involves putting the data that form the image of what you want to display into the data registers, then putting instructions in the instruction register. The LiquidCrystal Library simplifies this for you so you don't need to know the low-level instructions.
 
-## Push Button
+## <a name="Push-Button"></a>Push Button
 
 The push button is a component that connects two points in a circuit when you connect it. 
 
@@ -85,7 +85,7 @@ Depending on how the push button is connected, we can create conditions that per
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%2010%20Push%20Button.png)
 
-## LED
+## <a name="LEDs"></a>LED
 
 In this project, I use LEDs to show the user when they have to input the sequence (using a green LED) and when they have lost the game (using a red LED).
 

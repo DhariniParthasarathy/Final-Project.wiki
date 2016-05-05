@@ -5,7 +5,7 @@ Here is the list of topics covered in this page:
 2. [Game Setup](#Game-Setup)   
 3. [Added Value](#Added-Value)
 
-# ECE 387 Final Individual Project Proposal
+# <a name="Project-Proposal"></a>ECE 387 Final Individual Project Proposal
 
 To reiterate, this project is built upon my midterm project, wherein I used a haptic motor driver to create different effects on a vibration motor based on the input from a flex sensor.
 
@@ -21,7 +21,7 @@ There will be 7 levels in the game. In the first level, the output will be a seq
 
 If, at any point, the user inputs the sequence incorrectly, the game will end with a red LED lighting up and a buzzer sounding for 2 seconds.
 
-# Game Setup
+# <a name="Game-Setup"></a>Game Setup
 
 Here is what happens when a user plays the game. 
 
@@ -35,7 +35,7 @@ There are two LEDs. A green LED that tells the user it is time to remember the s
 
 Finally, there is a buzzer that sounds if the user loses the game.
 
-#Added Value
+#<a name="Added-Value"></a>Added Value
 
 [NEXT: MATERIALS AND DESCRIPTION](https://github.com/DhariniParthasarathy/Final-Project/wiki/B.-Materials-and-Description)    
 [PREVIOUS: HOME](https://github.com/DhariniParthasarathy/Final-Project/wiki)

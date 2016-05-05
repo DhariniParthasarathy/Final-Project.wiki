@@ -6,7 +6,7 @@ Given below is the table of contents for this page:
 3. [Push Button Assembly](#Push-Button-Assembly)    
 4. [LED Assembly](#LED-Assembly)    
 5. [Buzzer Assembly](#Buzzer-Assembly)    
-6. [DRV2605 Wiring](#DRV2605-Wiring)
+6. [DRV2605 Wiring](#DRV2605-Wiring)     
 7. [LCD Screen Wiring](#LCD-Screen-Wiring)    
 8. [Push Button Wiring](#Push-Button-Wiring)   
 9. [LED Wiring](#LED-Wiring)   

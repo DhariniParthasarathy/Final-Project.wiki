@@ -3,7 +3,7 @@
 Here is a list of all the components I used for this project:
 
 1. [Arduino Uno](#Arduino-Uno)    
-2. [DRV2605 Haptic Motor Driver](DRV2605-Haptic-Motor-Driver)    
+2. [DRV2605 Haptic Motor Driver](#DRV2605-Haptic-Motor-Driver)    
 3. Vibration Motor    
 4. LCD Screen    
 5. Push Buttons    

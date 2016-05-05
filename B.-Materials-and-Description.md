@@ -2,8 +2,8 @@
 
 Here is a list of all the components I used for this project:
 
-1. [Arduino Uno](##Arduino-Uno)    
-2. [DRV2605 Haptic Motor Driver](##DRV2605-Haptic-Motor-Driver)    
+1. [Arduino Uno](#Arduino-Uno)    
+2. [DRV2605 Haptic Motor Driver](#DRV2605-Haptic-Motor-Driver)    
 3. Vibration Motor    
 4. LCD Screen    
 5. Push Buttons    
@@ -23,7 +23,7 @@ The Uno is a microcontroller board based on the ATmega328P. It has 14 digital in
 
 ![](https://github.com/DhariniParthasarathy/Final-Project/blob/master/Pictures/Picture%205%20Arduino%20Uno.png)
 
-## DRV2605 Haptic Motor Driver
+## <a name="DRV2605-Haptic-Motor-Driver"></a>DRV2605 Haptic Motor Driver
 
 The DRV2605L is a motor driver specifically designed to control haptic motors, such as vibration motors. This driver has the ability to have various effects when driving a vibrator motor. For example, ramping the vibration level up and down, 'click' effects, different buzzer levels, or even having the vibration follow a musical/audio input.  
 

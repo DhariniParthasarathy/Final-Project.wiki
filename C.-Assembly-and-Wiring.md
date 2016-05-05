@@ -105,7 +105,7 @@ In this project, we use two LEDs. Let us call then 'red LED,' and 'green LED.' C
 
 * The digital I/O pin of the red LED is 12.
 
-### <a name="Buzzer"></a>Buzzer Wiring
+### <a name="Buzzer-Wiring"></a>Buzzer Wiring
 
 Connect the buzzer to ground as per the assembly instructions. 
 
